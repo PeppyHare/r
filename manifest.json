@@ -4,12 +4,18 @@
   "start_url": "/r/",
   "scope": "/r/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
+      "type": "image/png",
+      "src": "/r/favicon.png",
+      "sizes": "96x96"
+    },
+    {
+      "type": "image/svg+xml",
       "src": "/r/favicon.svg",
-      "sizes": "512x512"
+      "sizes": "any"
     }
   ]
 }
