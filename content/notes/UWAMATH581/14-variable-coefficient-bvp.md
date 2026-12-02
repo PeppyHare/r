@@ -17,7 +17,7 @@ where \\( a, b, c, f \\) are given functions, subject to the Robin boundary cond
 a(0) \dv{u}{t}(0) = \alpha_0 u(0) + \beta_0 \qquad a(1) \dv{u}{t}(1) = \alpha_1 u(1) + \beta_1
 {{< /katex >}}
 
-with given coefficients {{< katex >}} \alpha_0, \alpha_1, \beta_0, \beta_1 {{< /katex >}}. We follow the usual [three steps](../13-finite-differences/#general-structure-of-a-finite-difference-method).
+with given coefficients {{< katex >}} \alpha_0, \alpha_1, \beta_0, \beta_1 {{< /katex >}}. We follow the usual [three steps](13-finite-differences.md#general-structure-of-a-finite-difference-method).
 
 ## Step 1: A Uniform Grid
 

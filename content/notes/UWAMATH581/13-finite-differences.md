@@ -5,7 +5,7 @@ weight: 130
 
 # Finite Difference Methods
 
-Motivated by the [Poisson example](../12-bvp-motivation/#poissons-equation), we now outline the general framework of **finite difference methods** (FDMs) for solving BVPs.
+Motivated by the [Poisson example](12-bvp-motivation.md#poissons-equation), we now outline the general framework of **finite difference methods** (FDMs) for solving BVPs.
 
 ## General Structure of a Finite Difference Method
 
@@ -129,7 +129,11 @@ Writing {{< katex >}} \vec{e} = (e_1, \ldots, e_{N-1}) {{< /katex >}} and {{< ka
 
 {{< katex display >}}
 A \vec{e} = \Delta t^2 \vec{\tau} \quad \Rightarrow \quad \vec{e} = \Delta t^2 A^{-1} \vec{\tau}
-\qquad
+{{< /katex >}}
+
+where
+
+{{< katex display >}}
 A = \begin{bmatrix}
 -2 & 1 & 0 & & \cdots & 0 \\
 1 & -2 & 1 & 0 & \cdots & 0 \\

@@ -207,4 +207,4 @@ so
 (u - u_\epsilon)_n = (1 + \Delta t \lambda)^n (u - u_\epsilon)_0
 {{< /katex >}}
 
-The magnitude of the error stays controlled as \\( n \to \infty \\) only if \\( |1 + \Delta t \lambda| \leq 1 \\). This is a restriction on how large \\( \Delta t \\) can be if we want to avoid spurious oscillations in the numerical solution, which we formalize as [absolute stability](../07-absolute-stability/).
+The magnitude of the error stays controlled as \\( n \to \infty \\) only if \\( |1 + \Delta t \lambda| \leq 1 \\). This is a restriction on how large \\( \Delta t \\) can be if we want to avoid spurious oscillations in the numerical solution, which we formalize as [absolute stability](07-absolute-stability.md).

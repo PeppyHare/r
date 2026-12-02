@@ -93,7 +93,7 @@ Both forward and backward Euler are first-order accurate (left as a homework ass
 
 ## Empirical Validation of the Order of Convergence
 
-It turns out both Euler methods are also first-order convergent. That's harder to prove (see [next lecture](../06-convergence-and-lax/)), but we can pretty convincingly show it empirically. If \\( |e_n| \approx C \Delta t^p \\), then
+It turns out both Euler methods are also first-order convergent. That's harder to prove (see [next lecture](06-convergence-and-lax.md)), but we can pretty convincingly show it empirically. If \\( |e_n| \approx C \Delta t^p \\), then
 
 {{< katex display >}}
 \log |e_n| \approx \log C + p \log \Delta t
@@ -108,7 +108,7 @@ so the slope of \\( \log |e_n| \\) against \\( \log \Delta t \\) estimates \\( p
 
 Since the error bound holds uniformly in \\( n \\), it's usually sufficient to use {{< katex >}} \max_n |e_n| {{< /katex >}}. The average {{< katex >}} \frac{1}{N} \sum_n |e_n| {{< /katex >}} also works and gives the same rate for ODE solvers — but for other kinds of algorithms the average rate can be better than the max rate, so be careful interpreting it.
 
-For example, forward Euler on [Stefan's ice-growth problem](../04-nonlinear-systems/#example-growing-ice-thickness), with exact solution \\( u(t) = \sqrt{2Dt + c^2} \\):
+For example, forward Euler on [Stefan's ice-growth problem](04-nonlinear-systems.md#example-growing-ice-thickness), with exact solution \\( u(t) = \sqrt{2Dt + c^2} \\):
 
 <p align="center"> <img alt="img/amath581/stefan_forward_euler_convergence.svg" src="/r/img/amath581/stefan_forward_euler_convergence.svg" width="450" /> </p>
 

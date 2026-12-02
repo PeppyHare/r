@@ -5,7 +5,7 @@ weight: 120
 
 # Motivating Numerical Methods for BVPs
 
-So far we've focused on IVPs: ODEs with initial conditions at a given time, solved with time-marching methods. IVPs have a natural interpretation as dynamic phenomena simulated forward in time. Now we turn to [BVPs](../02-ivps-and-bvps/#general-form-of-a-bvp), problems of the form
+So far we've focused on IVPs: ODEs with initial conditions at a given time, solved with time-marching methods. IVPs have a natural interpretation as dynamic phenomena simulated forward in time. Now we turn to [BVPs](02-ivps-and-bvps.md#general-form-of-a-bvp), problems of the form
 
 {{< katex display >}}
 \frac{\dd^n u}{\dd t^n} = f\left(t, u, \dv{u}{t}, \ldots, \frac{\dd^{n-1} u}{\dd t^{n-1}}\right) \qquad a < t < b

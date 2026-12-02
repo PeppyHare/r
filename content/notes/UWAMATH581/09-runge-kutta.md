@@ -64,7 +64,7 @@ u(t_n) - u(t_{n-1}) \approx \Delta t \, f(t_n, u(t_n))
 u_n = u_{n-1} + \Delta t \, f(t_n, u_n)
 {{< /katex >}}
 
-- **Trapezoidal rule** \\( \to \\) the [trapezoid method](../05-accuracy/#trapezoid-method) from before:
+- **Trapezoidal rule** \\( \to \\) the [trapezoid method](05-accuracy.md#trapezoid-method) from before:
 
 {{< katex display >}}
 u_n = u_{n-1} + \frac{\Delta t}{2} \left( f(t_{n-1}, u_{n-1}) + f(t_n, u_n) \right)
@@ -153,7 +153,7 @@ Substituting, the \\( \mathcal{O}(1) \\) and \\( \mathcal{O}(\Delta t) \\) terms
 \tau_n = \Delta t^2 \left[ \frac{1}{24} \left( f_{tt} + 2 f_{tu} f + f_{uu} f^2 \right) + \frac{1}{6} f_u \left( f_t + f_u f \right) \right] + \mathcal{O}(\Delta t^3) = \mathcal{O}(\Delta t^2)
 {{< /katex >}}
 
-It can also be shown that the method is 0-stable, so by the [Lax equivalence theorem](../06-convergence-and-lax/#consistency--stability--convergence) it's second-order convergent.
+It can also be shown that the method is 0-stable, so by the [Lax equivalence theorem](06-convergence-and-lax.md#consistency--stability--convergence) it's second-order convergent.
 
 ## Classical Fourth-Order Runge-Kutta (RK4)
 

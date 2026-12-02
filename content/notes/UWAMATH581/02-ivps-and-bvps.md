@@ -70,7 +70,7 @@ Intuitively, IVPs are dynamic problems: start with initial data and march forwar
 >
 > where {{< katex >}} \vec{u} : [t_0, t_1] \to \mathbb{R}^d {{< /katex >}} is the unknown solution, {{< katex >}} \vec{f} : [t_0, t_1] \times \mathbb{R}^d \to \mathbb{R}^d {{< /katex >}} is the RHS, and {{< katex >}} \vec{u}_0 \in \mathbb{R}^d {{< /katex >}} is the given initial condition.
 
-All the examples from [Lecture 1](../01-intro/) are IVPs. It is sufficient to only consider first-order systems, because any higher-order system can be converted into a first-order one. Given
+All the examples from [Lecture 1](01-intro.md) are IVPs. It is sufficient to only consider first-order systems, because any higher-order system can be converted into a first-order one. Given
 
 {{< katex display >}}
 \frac{\dd^n u}{\dd t^n} = f\left(t, u, \dv{u}{t}, \ldots, \frac{\dd^{n-1} u}{\dd t^{n-1}}\right)

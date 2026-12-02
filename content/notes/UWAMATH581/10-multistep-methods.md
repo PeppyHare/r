@@ -5,7 +5,7 @@ weight: 100
 
 # Higher Order Methods II: Linear Multistep Methods
 
-The [Runge-Kutta methods](../09-runge-kutta/) are **1-step methods**: the estimate of {{< katex >}} u_n {{< /katex >}} only depends on {{< katex >}} u_{n-1} {{< /katex >}}. This is a point of possible confusion, since an RK scheme still takes additional *stages* to compute {{< katex >}} u_n {{< /katex >}} (RK4 has three intermediate values). But all of those stages are built from {{< katex >}} u_{n-1} {{< /katex >}} alone, never from {{< katex >}} u_{n-2}, u_{n-3}, \ldots {{< /katex >}}.
+The [Runge-Kutta methods](09-runge-kutta.md) are **1-step methods**: the estimate of {{< katex >}} u_n {{< /katex >}} only depends on {{< katex >}} u_{n-1} {{< /katex >}}. This is a point of possible confusion, since an RK scheme still takes additional *stages* to compute {{< katex >}} u_n {{< /katex >}} (RK4 has three intermediate values). But all of those stages are built from {{< katex >}} u_{n-1} {{< /katex >}} alone, never from {{< katex >}} u_{n-2}, u_{n-3}, \ldots {{< /katex >}}.
 
 In contrast, **linear multistep methods** (LMMs) estimate {{< katex >}} u_n {{< /katex >}} from several previous estimates {{< katex >}} u_{n-1}, u_{n-2}, u_{n-3}, \ldots {{< /katex >}}.
 

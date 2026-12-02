@@ -5,7 +5,7 @@ weight: 70
 
 # Absolute Stability
 
-In [Accuracy](../05-accuracy/) we introduced convergence and numerical accuracy. A convergent algorithm is the minimum we need for it to be useful: eventually, with enough computing power (small \\( \Delta t \\)), it gives a good approximation to the truth. An order of convergence makes this much stronger, since it tells us exactly how fast the error decays. But accuracy alone isn't quite sufficient to make a method useful, and there's a tension between accuracy and *stability*.
+In [Accuracy](05-accuracy.md) we introduced convergence and numerical accuracy. A convergent algorithm is the minimum we need for it to be useful: eventually, with enough computing power (small \\( \Delta t \\)), it gives a good approximation to the truth. An order of convergence makes this much stronger, since it tells us exactly how fast the error decays. But accuracy alone isn't quite sufficient to make a method useful, and there's a tension between accuracy and *stability*.
 
 ## Absolute Stability on the Test ODE
 
@@ -15,7 +15,7 @@ Recall the test ODE
 \dv{u}{t} = \lambda u \qquad u(0) = c
 {{< /katex >}}
 
-and the [experiment](../03-euler-methods/#comparing-forward-and-backward-euler-on-the-test-ode) where forward Euler oscillated wildly for large \\( \Delta t \\) while backward Euler stayed stable. This behavior is so fundamental that the mathematical definition of stability is usually built around the test ODE itself.
+and the [experiment](03-euler-methods.md#comparing-forward-and-backward-euler-on-the-test-ode) where forward Euler oscillated wildly for large \\( \Delta t \\) while backward Euler stayed stable. This behavior is so fundamental that the mathematical definition of stability is usually built around the test ODE itself.
 
 The exact solution is \\( u(t) = c e^{\lambda t} \\), so if \\( \text{Re}(\lambda) < 0 \\) the solution decays to zero as \\( t \to \infty \\). Applying forward Euler,
 

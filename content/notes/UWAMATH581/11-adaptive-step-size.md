@@ -7,7 +7,7 @@ weight: 110
 
 So far we've mostly used a fixed step size, {{< katex >}} t_n - t_{n-1} = \Delta t {{< /katex >}}. In practice a fixed choice is often sub-optimal: varying the step size can give much more efficient algorithms.
 
-As an example, take the [stiff ODE](../08-stiffness/#example-a-stiff-scalar-ode)
+As an example, take the [stiff ODE](08-stiffness.md#example-a-stiff-scalar-ode)
 
 {{< katex display >}}
 \dv{u}{t} = -100 \left( u - \sin(t) \right) \qquad u(0) = 1

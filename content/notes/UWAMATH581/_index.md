@@ -31,3 +31,12 @@ Course notes from AMATH 581 at the University of Washington, Seattle. Supplement
   - [Motivating Numerical Methods for BVPs](12-bvp-motivation.md)
   - [Finite Difference Methods](13-finite-differences.md)
   - [Solving a Variable Coefficient Second Order BVP](14-variable-coefficient-bvp.md)
+  - [Ansatz Methods and Spectral Collocation](15-ansatz-methods.md)
+  - [Weak Solutions and the Finite Element Method](16-finite-element-method.md)
+
+### Numerical Methods for PDEs
+
+  - [Introduction to PDEs and Numerical Methods for Solving Them](17-intro-to-pdes.md)
+  - [Solving the Heat Equation with the Method of Lines](18-method-of-lines.md)
+  - [Solving Poisson's Equation in 2D: Part I](19-poisson-2d-part-1.md)
+  - [Solving Poisson's Equation in 2D: Part II](20-poisson-2d-part-2.md)
