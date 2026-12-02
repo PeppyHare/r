@@ -127,7 +127,7 @@ with exact solution \\( u(t) = c e^{\lambda t} \\). We allow complex \\( \lambda
 
 <p align="center"> <img alt="img/amath581/test_ode_euler_dt0.5.svg" src="/r/img/amath581/test_ode_euler_dt0.5.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/test_ode_euler_dt2.2.svg" src="/r/img/amath581/test_ode_euler_dt2.2.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Forward and backward Euler on the test ODE. Left: \( \Delta t = 0.5 \). Right: \( \Delta t = 2.2 \).</em></p>
+<p align="center"><em>Forward and backward Euler on the test ODE. Left: {{< katex >}} \Delta t = 0.5 {{< /katex >}}. Right: {{< katex >}} \Delta t = 2.2 {{< /katex >}}.</em></p>
 
 With \\( \Delta t = 0.5 \\), both numerical solutions deviate a bit from the truth (expected, since we only solve approximately) but stay close and match its qualitative behavior. With \\( \Delta t = 2.2 \\) the picture changes: forward Euler exhibits large oscillations, while backward Euler remains more or less *stable*.
 

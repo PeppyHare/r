@@ -4,10 +4,6 @@ weight: 910
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Zeeman Spectroscopy
 
 ## Motivation

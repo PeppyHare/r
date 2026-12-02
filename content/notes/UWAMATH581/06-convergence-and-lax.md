@@ -169,7 +169,7 @@ Now that we have an idea of how error analysis works for an ODE solver, we turn 
 
 <p align="center"> <img alt="img/amath581/stiff_forward_euler.svg" src="/r/img/amath581/stiff_forward_euler.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/stiff_backward_euler.svg" src="/r/img/amath581/stiff_backward_euler.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Forward Euler (left) and backward Euler (right). Forward Euler produces spurious oscillations that vanish for sufficiently small \( \Delta t \); backward Euler never has them.</em></p>
+<p align="center"><em>Forward Euler (left) and backward Euler (right). Forward Euler produces spurious oscillations that vanish for sufficiently small {{< katex >}} \Delta t {{< /katex >}}; backward Euler never has them.</em></p>
 
 When \\( \Delta t \\) is large, the two schemes behave very differently: forward Euler predicts large spurious oscillations that aren't in the backward Euler solution. The goal of stability analysis is to understand this phenomenon and come up with conditions or constraints that avoid it.
 

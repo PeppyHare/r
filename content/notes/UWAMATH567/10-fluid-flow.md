@@ -3,10 +3,6 @@ title: Fluid Flow
 weight: 100
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Ideal Fluid Flow
 
 Suppose we have an irrotational fluid:

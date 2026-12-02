@@ -1,0 +1,3 @@
+{{- /* Math passthrough from markdown: \\( \\) and $ $ inline, \\[ \\] and $$ $$ block.
+     Delimiters are set in config.yaml (markup.goldmark.extensions.passthrough). */ -}}
+{{- partial "math.html" (dict "tex" .Inner "display" (eq .Type "block") "page" .Page) | safeHTML -}}

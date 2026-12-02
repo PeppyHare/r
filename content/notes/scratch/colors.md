@@ -3,10 +3,6 @@ title: "Adding Color"
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 Here is a good reference list of the pre-defined HTML colors: https://developer.mozilla.org/en-US/docs/Web/CSS/named-color
 
 

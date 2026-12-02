@@ -3,10 +3,6 @@ title: Residue calculus and applications of contour integration
 weight: 50
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 
 
 # Residues
@@ -34,8 +30,6 @@ We call \\( a_{-1} \\) the **residue** at \\( z_0 \\).
 Now we can write down the residue theorem:
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Cauchy's Residue Theorem**
 > 
 > Let \\( C \\) be a simple closed contour within and on which a function \\( f(z) \\) is analytic except for a finite number of isolated singularities \\( z_1, \ldots, z_m  \\). Then
@@ -88,8 +82,6 @@ So, the general recipe is: If \\( f(z) \\) has an \\( m^{th} \\) order pole at \
 In the case of an essential singularity with infinite order, we have no choice but to find the Laurent series expansion and pick out the \\( a_{-1} \\) term directly. No differentiation tricks will help us there.
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Residue of rational functions**
 > 
 > This gives us a useful formula to find the residue at a simple pole of \\( z_0 \\) of a rational function

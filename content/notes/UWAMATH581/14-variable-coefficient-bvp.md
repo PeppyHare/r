@@ -25,7 +25,7 @@ Use a uniform grid on \\( [0, 1] \\), \\( t_j = j \Delta t \\) for \\( j = 0, \l
 
 <p align="center"> <img alt="img/amath581/grid_ghost_points.svg" src="/r/img/amath581/grid_ghost_points.svg" width="600" /> </p>
 
-<p align="center"><em>The uniform grid on \( [0, 1] \). Boundary points \( t_0 = 0 \) and \( t_N = 1 \) are large dots; the ghost points \( t_{-1} \) and \( t_{N+1} \) are crosses.</em></p>
+<p align="center"><em>The uniform grid on {{< katex >}} [0, 1] {{< /katex >}}. Boundary points {{< katex >}} t_0 = 0 {{< /katex >}} and {{< katex >}} t_N = 1 {{< /katex >}} are large dots; the ghost points {{< katex >}} t_{-1} {{< /katex >}} and {{< katex >}} t_{N+1} {{< /katex >}} are crosses.</em></p>
 
 ## Step 2: Discretize the BVP
 
@@ -53,7 +53,7 @@ For \\( (a u')' \\) we need some care, since we'd prefer not to differentiate th
 
 <p align="center"> <img alt="img/amath581/diffusion_stencil.svg" src="/r/img/amath581/diffusion_stencil.svg" width="600" /> </p>
 
-<p align="center"><em>The stencil around \( t_j \). Level 1 (middle row): grid values \( u_{j-1}, u_j, u_{j+1} \) are combined to approximate \( a u' \) at the midpoints \( t_{j \pm 1/2} \), where \( a \) is sampled (hollow squares). Level 2 (top): the midpoint values are combined to approximate \( (a u')' \) at \( t_j \).</em></p>
+<p align="center"><em>The stencil around {{< katex >}} t_j {{< /katex >}}. Level 1 (middle row): grid values {{< katex >}} u_{j-1}, u_j, u_{j+1} {{< /katex >}} are combined to approximate {{< katex >}} a u' {{< /katex >}} at the midpoints {{< katex >}} t_{j \pm 1/2} {{< /katex >}}, where {{< katex >}} a {{< /katex >}} is sampled (hollow squares). Level 2 (top): the midpoint values are combined to approximate {{< katex >}} (a u')' {{< /katex >}} at {{< katex >}} t_j {{< /katex >}}.</em></p>
 
 **Level 1.** Centered differences estimate \\( u' \\) at the midpoints:
 

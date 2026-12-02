@@ -3,10 +3,6 @@ title: "Goedbloed (2019)"
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 ## Thermonuclear fusion and plasma confinement
 
 Nuclear reactions release net energy if there is a mass defect, i.e. if

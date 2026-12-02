@@ -4,10 +4,6 @@ weight: 10
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 ## Syllabus
 
 - Learn the basis of common computational methods used for plasma physics, specifically, methods applied to magnetic confinement, plasma thrusters, and astrophysics.

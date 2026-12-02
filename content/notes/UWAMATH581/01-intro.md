@@ -47,7 +47,7 @@ u(t) = u_0 \cos(\omega t) + \frac{v_0}{\omega} \sin(\omega t) \qquad \forall \, 
 
 <p align="center"> <img alt="img/amath581/harmonic_oscillator.svg" src="/r/img/amath581/harmonic_oscillator.svg" width="400" /> </p>
 
-<p align="center"><em>Analytic solution with \( u_0 = 1 \), \( v_0 = 0.5 \), \( \omega = 2 \).</em></p>
+<p align="center"><em>Analytic solution with {{< katex >}} u_0 = 1 {{< /katex >}}, {{< katex >}} v_0 = 0.5 {{< /katex >}}, {{< katex >}} \omega = 2 {{< /katex >}}.</em></p>
 
 ## Systems of ODEs
 

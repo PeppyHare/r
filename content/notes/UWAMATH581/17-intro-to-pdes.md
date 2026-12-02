@@ -48,11 +48,11 @@ Here {{< katex >}} \partial\Omega = \overline{\Omega} \setminus \Omega {{< /kate
 
 <p align="center"> <img alt="img/amath581/heat_domain.svg" src="/r/img/amath581/heat_domain.svg" width="100%" /> </p>
 
-<p align="center"><em>Space-time domains of the heat equation. (a) The 1D problem: the PDE is imposed in the interior \( (0, T] \times (a, b) \) (shaded), the initial condition on the bottom edge \( t = 0 \), and the boundary conditions on the lateral edges \( x = a \) and \( x = b \). The corners (open circles) are excluded from both. (b) The higher-dimensional analogue: the space-time cylinder \( (0, T] \times \Omega \). The PDE is imposed inside the cylinder, the initial condition on its base \( \{0\} \times \Omega \), and the boundary conditions on its lateral surface \( (0, T] \times \partial\Omega \).</em></p>
+<p align="center"><em>Space-time domains of the heat equation. (a) The 1D problem: the PDE is imposed in the interior {{< katex >}} (0, T] \times (a, b) {{< /katex >}} (shaded), the initial condition on the bottom edge {{< katex >}} t = 0 {{< /katex >}}, and the boundary conditions on the lateral edges {{< katex >}} x = a {{< /katex >}} and {{< katex >}} x = b {{< /katex >}}. The corners (open circles) are excluded from both. (b) The higher-dimensional analogue: the space-time cylinder {{< katex >}} (0, T] \times \Omega {{< /katex >}}. The PDE is imposed inside the cylinder, the initial condition on its base {{< katex >}} \{0\} \times \Omega {{< /katex >}}, and the boundary conditions on its lateral surface {{< katex >}} (0, T] \times \partial\Omega {{< /katex >}}.</em></p>
 
 <p align="center"> <img alt="img/amath581/heat_2d_snapshots.webp" src="/r/img/amath581/heat_2d_snapshots.webp" width="100%" /> </p>
 
-<p align="center"><em>The heat equation on the unit square with \( f = 0 \), zero Dirichlet boundary conditions, and an initial condition made of two Gaussian bumps. The solution diffuses, smooths out, and decays to zero.</em></p>
+<p align="center"><em>The heat equation on the unit square with {{< katex >}} f = 0 {{< /katex >}}, zero Dirichlet boundary conditions, and an initial condition made of two Gaussian bumps. The solution diffuses, smooths out, and decays to zero.</em></p>
 
 <p align="center"> <img alt="img/amath581/heat_2d_animation.webp" src="/r/img/amath581/heat_2d_animation.webp" width="400" /> </p>
 
@@ -73,7 +73,7 @@ No initial condition is needed now, but we still need a boundary condition.
 
 <p align="center"> <img alt="img/amath581/poisson_2d.webp" src="/r/img/amath581/poisson_2d.webp" width="100%" /> </p>
 
-<p align="center"><em>The Poisson equation \( -\nabla^2 u = f \) on the unit square with zero Dirichlet boundary conditions. The source \( f \) (left) is a positive and a negative Gaussian bump, like a heat source and a heat sink; the solution \( u \) is shown in the center and right.</em></p>
+<p align="center"><em>The Poisson equation {{< katex >}} -\nabla^2 u = f {{< /katex >}} on the unit square with zero Dirichlet boundary conditions. The source {{< katex >}} f {{< /katex >}} (left) is a positive and a negative Gaussian bump, like a heat source and a heat sink; the solution {{< katex >}} u {{< /katex >}} is shown in the center and right.</em></p>
 
 ### Hyperbolic PDEs
 
@@ -91,7 +91,7 @@ Since the PDE is second order in time, we need two initial conditions: the initi
 
 <p align="center"> <img alt="img/amath581/wave_2d_snapshots.webp" src="/r/img/amath581/wave_2d_snapshots.webp" width="100%" /> </p>
 
-<p align="center"><em>The wave equation on the unit square with \( f = 0 \), zero Dirichlet boundary conditions, an initial Gaussian pulse \( u_0 \), and zero initial velocity. Unlike the heat equation, the pulse doesn't decay: it propagates outward as a ring and reflects off the boundary.</em></p>
+<p align="center"><em>The wave equation on the unit square with {{< katex >}} f = 0 {{< /katex >}}, zero Dirichlet boundary conditions, an initial Gaussian pulse {{< katex >}} u_0 {{< /katex >}}, and zero initial velocity. Unlike the heat equation, the pulse doesn't decay: it propagates outward as a ring and reflects off the boundary.</em></p>
 
 <p align="center"> <img alt="img/amath581/wave_2d_animation.webp" src="/r/img/amath581/wave_2d_animation.webp" width="400" /> </p>
 
@@ -143,4 +143,4 @@ This is the **5-point stencil** for the Laplacian, since it couples each node {{
 
 <p align="center"> <img alt="img/amath581/laplacian_stencil.svg" src="/r/img/amath581/laplacian_stencil.svg" width="100%" /> </p>
 
-<p align="center"><em>Finite difference discretization of the Laplacian on \( \Omega = (0, 1)^2 \). (a) A uniform grid with spacings \( \Delta x \) and \( \Delta y \). The values \( u_{i,j} \) at the boundary nodes (filled) are given by the boundary condition, while the values at the interior nodes (hollow) are unknown. The 5-point stencil centered at an interior node \( (x_i, y_j) \) is highlighted. (b) The 5-point stencil with the weight multiplying each \( u_{i,j} \) in the approximation of \( \nabla^2 u(x_i, y_j) \).</em></p>
+<p align="center"><em>Finite difference discretization of the Laplacian on {{< katex >}} \Omega = (0, 1)^2 {{< /katex >}}. (a) A uniform grid with spacings {{< katex >}} \Delta x {{< /katex >}} and {{< katex >}} \Delta y {{< /katex >}}. The values {{< katex >}} u_{i,j} {{< /katex >}} at the boundary nodes (filled) are given by the boundary condition, while the values at the interior nodes (hollow) are unknown. The 5-point stencil centered at an interior node {{< katex >}} (x_i, y_j) {{< /katex >}} is highlighted. (b) The 5-point stencil with the weight multiplying each {{< katex >}} u_{i,j} {{< /katex >}} in the approximation of {{< katex >}} \nabla^2 u(x_i, y_j) {{< /katex >}}.</em></p>

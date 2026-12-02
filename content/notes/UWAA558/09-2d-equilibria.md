@@ -123,7 +123,7 @@ For the G-S equation to be solvable, you need to specify the equilibrium by spec
 In general, the Grad-Shafranov equation leads to a matrix equation 
 
 {{< katex display >}}
-\overline \vec A \vec \Psi + \vec f(\Psi) = \vec g
+\overline{\vec A} \vec \Psi + \vec f(\Psi) = \vec g
 {{< /katex >}}
 
 Depending on the conditions we place on {{< katex >}} \Psi {{< /katex >}}, {{< katex >}} \vec f(\Psi) {{< /katex >}} can be a nonlinear function.

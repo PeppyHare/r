@@ -33,7 +33,7 @@ Empirically, convergence looks like the numerical solution approaching the truth
 
 <p align="center"> <img alt="img/amath581/test_ode_convergence_solution.svg" src="/r/img/amath581/test_ode_convergence_solution.svg" width="32%" style="min-width: 0" /> <img alt="img/amath581/test_ode_convergence_error.svg" src="/r/img/amath581/test_ode_convergence_error.svg" width="32%" style="min-width: 0" /> <img alt="img/amath581/test_ode_convergence_error_semilogy.svg" src="/r/img/amath581/test_ode_convergence_error_semilogy.svg" width="32%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Left: numerical solutions approach the truth. Middle: errors \( |u(t_n) - u_n| \) shrink with \( \Delta t \). Right: the same errors on a semilog scale, which we routinely use since errors are small.</em></p>
+<p align="center"><em>Left: numerical solutions approach the truth. Middle: errors {{< katex >}} |u(t_n) - u_n| {{< /katex >}} shrink with {{< katex >}} \Delta t {{< /katex >}}. Right: the same errors on a semilog scale, which we routinely use since errors are small.</em></p>
 
 ## Numerical Accuracy
 
@@ -112,7 +112,7 @@ For example, forward Euler on [Stefan's ice-growth problem](04-nonlinear-systems
 
 <p align="center"> <img alt="img/amath581/stefan_forward_euler_convergence.svg" src="/r/img/amath581/stefan_forward_euler_convergence.svg" width="450" /> </p>
 
-<p align="center"><em>\( \max_n |e_n| \) against \( \Delta t \) for forward Euler on Stefan's ice-growth problem.</em></p>
+<p align="center"><em>{{< katex >}} \max_n |e_n| {{< /katex >}} against {{< katex >}} \Delta t {{< /katex >}} for forward Euler on Stefan's ice-growth problem.</em></p>
 
 ## Trapezoid Method
 

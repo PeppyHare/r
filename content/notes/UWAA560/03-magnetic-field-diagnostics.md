@@ -166,6 +166,7 @@ So the voltage we measure is related to the time rate of change of the current e
 - Signals can be _very_ large, easily \\( \sim 1 kV \\). So adding an attenuator upstream of your measurement circuit is important.
 - The signal can be contaminated by unwanted \\( \dot{\vec B} \\), so the coils are counter-wound.
 <p align="center"> <img alt="18.png" src="/r/img/560/18.png" /> </p>
+
 In the lab, we'll often fabricate these coils by stripping the outer sheath and outer conductor from a length of RG58 coaxial cable. Then, we take a wire and solder it to the end of the inner conductor, then wrap the wire about the insulator of the RG58 back towards the un-stripped end. Finally, connect the wire to the outer conductor of the coaxial cable.
 <p align="center"> <img alt="14.png" src="/r/img/560/14.png" /> </p>
 

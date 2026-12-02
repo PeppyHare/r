@@ -3,10 +3,6 @@ title: Real Integrals
 weight: 60
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 
 # Real Integrals
 
@@ -264,8 +260,6 @@ The concept of residue at infinity is quite useful when we integrate rational fu
 
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Theorem**
 > 
 > Let \\( f(z) = N(z) / D(z) \\) be a rational function such that the degree of \\( D(z) \\) exceeds the degree of \\( N(z) \\) by at least two. Then
@@ -377,8 +371,6 @@ must be made more carefully. We say that \\( f(z) \rightarrow 0 \\) **uniformly*
 ### Jordan's Lemma
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Jordan's Lemma**
 > 
 > Suppose that on the circular arc \\( C_R \\) shown above, we have \\( f(z) \rightarrow 0 \\) uniformly as \\( R \rightarrow \infty \\). Then
@@ -565,8 +557,6 @@ With this, we can write down a modified residue theorem for the principle value 
 
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Modified Residue Theorem**
 > 
 > If \\( f(z) \\) has poles inside and on \\( C \\), then

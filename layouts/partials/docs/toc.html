@@ -1,0 +1,45 @@
+{{- /* Copy of themes/hugo-book/layouts/_partials/docs/toc.html. The only change: math
+     in headings is rendered at build time. Hugo builds .TableOfContents from the
+     heading source text, so the passthrough render hook never sees it. */ -}}
+{{- $toc := string .TableOfContents -}}
+{{- range findRE `\\\\\((.*?)\\\\\)` $toc | uniq -}}
+  {{- $tex := strings.TrimSuffix `\\)` (strings.TrimPrefix `\\(` .) -}}
+  {{- $toc = replace $toc . (partial "math.html" (dict "tex" (htmlUnescape $tex) "display" false "page" $)) -}}
+{{- end -}}
+{{ partial "docs/inject/toc-before" . }}
+{{ $toc | safeHTML }}
+{{ partial "docs/inject/toc-after" . }}
+
+{{ with (.Scratch.Get "bookBacklinks") | uniq }}
+<div class="flex book-toc-section">
+<svg class="book-icon" aria-hidden="true">{{ partial "docs/icon" "incoming" }}</svg>
+<nav class="flex">
+  <ul>
+  {{ range . }}
+    <li>
+    <a href="{{ .RelPermalink }}">
+      {{- partial "docs/title" .Page -}}
+    </a>
+    </li>
+  {{ end }}
+  </ul>
+</nav>
+</div>
+{{ end }}
+
+{{ with (.Scratch.Get "bookLinks") | uniq }}
+<div class="flex book-toc-section">
+<svg class="book-icon" aria-hidden="true">{{ partial "docs/icon" "outgoing" }}</svg>
+<nav class="flex">
+  <ul>
+  {{ range . }}
+  <li>
+    <a href="{{ .RelPermalink }}">
+      {{- partial "docs/title" .Page -}}
+    </a>
+  </li>
+  {{ end }}
+  </ul>
+</nav>
+</div>
+{{ end }}

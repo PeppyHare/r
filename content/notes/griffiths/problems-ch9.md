@@ -5,9 +5,6 @@ weight: 2900
 
 ## Chapter 9 Solved Problems
 
-{{< katex display >}}
-{{< /katex >}}
-
 ## Review Problem 1
 
 {{< tabs "1" >}}

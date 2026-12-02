@@ -4,10 +4,6 @@ weight: 60
 # bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Fluid Models for Plasmas
 
 ## Motivation for Fluid Models

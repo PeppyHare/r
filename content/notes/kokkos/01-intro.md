@@ -4,10 +4,6 @@ weight: 10
 bookToc: true
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Introduction
 
 Here we will talk about where Kokkos comes from, how to do simple things with parallel dispatch in Kokkos, and how to integrate it into a build system and make it work together with your applications.

@@ -3,9 +3,6 @@ title: "WARPXM 102 - Code Structure"
 bookToc: true
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 # What Happens When You Press Go?
 
 Following the sequence of events that take place in a WARPXM simulation by stepping through in the debugger has helped me to understand the code structure and concepts. I would highly recommend going through the process at least once. I have tried to explain what happens in plain English in the hopes that it will help me (and maybe someone else) to better understand how things are structured and what to expect when working with WARPXM.

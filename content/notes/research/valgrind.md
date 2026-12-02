@@ -3,9 +3,6 @@ title: "Valgrind"
 bookToc: true
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 # Valgrind
 
 [Valgrind](https://valgrind.org/) is an instrumentation framework which supplies several very useful debugging and profiling tools. Among these are the popular `memcheck`, which thoroughly checks for incorrect memory access, and `cachegrind`, which profiles the CPU usage of a program. I have found this to be a really well-designed, useful tool to measure the performance of a WARPXM run, without the need to add any custom instrumentation to the code.

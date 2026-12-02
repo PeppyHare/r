@@ -61,7 +61,7 @@ We define the right-hand-side as the linearized forcing function of our equilibr
 For a linear force function, we can also write it in terms of a spring constant tensor
 
 {{< katex display >}}
-\rho_0 \pdv{ ^2 \vec \xi }{t^2} = \vec F(\vec \xi) = - \overline \vec K \cdot \vec \xi
+\rho_0 \pdv{ ^2 \vec \xi }{t^2} = \vec F(\vec \xi) = - \overline{\vec K} \cdot \vec \xi
 {{< /katex >}}
 
 We can determine the stability behavior of a configuration by specifying an initial condition 
@@ -85,7 +85,7 @@ If {{< katex >}} \omega^2 > 0 {{< /katex >}}, the displacement will oscillate in
 {{< /katex >}}
 which we can write as a matrix equation
 {{< katex display >}}
-\overline \vec A\, \overline X = \lambda \overline X
+\overline{\vec A}\, \overline X = \lambda \overline X
 {{< /katex >}}
 {{< katex display >}}
 \frac{1}{\rho_0} \vec F (\vec \xi) = - \omega ^2 \vec \xi

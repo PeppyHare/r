@@ -3,10 +3,6 @@ title: Fourier Transforms and Laplace Transforms
 weight: 80
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Fourier Transform
 
 It's good to start out with the definition of a Fourier transform:
@@ -28,8 +24,6 @@ f(t) = \mathcal{F} ^{-1} (F(\lambda)) = \frac{1}{2 \pi} \int_{-\infty}^{\infty}e
 {{< /katex >}}
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Fourier's Theorem**
 > 
 > This is what gives us the ability to write down the inverse transform. We won't derive the theorem here since that is usually done in an earlier course. The general approach starts with the Fourier series expansion and takes the limit to converge to the Riemann sum of the integral. The theorem states:

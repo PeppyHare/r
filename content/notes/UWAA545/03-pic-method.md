@@ -4,10 +4,6 @@ weight: 30
 # bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Particle-In-Cell Model (Particle model revisited)
 
 The order of magnitude issues with the N-body model prevent a direct application in even simple laboratory plasmas. In a plasma with \\( N = O(10^{21}) \\), we have interactions on the order of \\( O(10^{42}) \\) making direct computation completely impractical.

@@ -21,7 +21,7 @@ Now \\( \hat{u} \\) is a proper function on \\( [a, b] \\), which is the object 
 
 <p align="center"> <img alt="img/amath581/piecewise_linear_interpolant_demo.svg" src="/r/img/amath581/piecewise_linear_interpolant_demo.svg" width="600" /> </p>
 
-<p align="center"><em>The IVP \( u' = \cos(2t) u \), \( u(0) = 1 \): the true solution, the forward Euler mesh function \( \vec{u} \) (dots), and its piecewise linear interpolant \( \hat{u} \).</em></p>
+<p align="center"><em>The IVP {{< katex >}} u' = \cos(2t) u {{< /katex >}}, {{< katex >}} u(0) = 1 {{< /katex >}}: the true solution, the forward Euler mesh function {{< katex >}} \vec{u} {{< /katex >}} (dots), and its piecewise linear interpolant {{< katex >}} \hat{u} {{< /katex >}}.</em></p>
 
 ## Hat Functions
 
@@ -51,7 +51,7 @@ and for the interior indices \\( n = 1, \ldots, N-1 \\)
 
 <p align="center"> <img alt="img/amath581/hat_functions.svg" src="/r/img/amath581/hat_functions.svg" width="600" /> </p>
 
-<p align="center"><em>The hat functions \( \phi_n \). Each is equal to 1 at its own mesh point \( t_n \) and 0 at every other mesh point.</em></p>
+<p align="center"><em>The hat functions {{< katex >}} \phi_n {{< /katex >}}. Each is equal to 1 at its own mesh point {{< katex >}} t_n {{< /katex >}} and 0 at every other mesh point.</em></p>
 
 With a little algebra (left for homework), one can show
 

@@ -3,9 +3,6 @@ title: "Electrodynamic Dory-Guest-Harris Instability"
 bookToc: false
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 Pretty much entirely based on this paper: [Electromagnetic extension of the Dory– Guest–Harris instability as a benchmark for Vlasov–Maxwell continuum kinetic simulations of magnetized plasmas](https://doi.org/10.1063/5.0057230)
 # Closed Integral Form of Dispersion Relation
 

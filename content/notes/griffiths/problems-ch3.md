@@ -5,9 +5,6 @@ weight: 2300
 
 ## Chapter 3 Solved Problems
 
-{{< katex display >}}
-{{< /katex >}}
-
 ### Problem 3.24
 
 {{< tabs "p3.24" >}}

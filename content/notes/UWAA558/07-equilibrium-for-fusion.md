@@ -5,7 +5,7 @@ weight: 70
 ---
 
 
-# Equilibrium for Fusion ({{< katex >}} \beta {{< /katex >}})
+# Equilibrium for Fusion (\\( \beta \\) )
 
 For a fusion device we would like to determine a magnetic configuration that confines plasma while it fuses. At fusion temperatures, the power required to maintain the equilibrium will be substantial. For a device to be useful, the power required to sustain the equilibrium must be less than the power released from fusion. Important loss terms for a confined plasma are transport (thermal conduction primarily) and radiation terms. The scaling factors are {{< katex >}} P_{Brem} \sim n^2 T^{1/2} {{< /katex >}} and {{< katex >}} P_{cycl} \sim n^2 T^2 {{< /katex >}} for radiation, and {{< katex >}} P_L \sim \frac{3nT}{\tau_E} {{< /katex >}} for thermal losses.
 

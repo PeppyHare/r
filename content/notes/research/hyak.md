@@ -3,9 +3,6 @@ title: "Hyak HPC"
 bookToc: true
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 # Hyak HPC
 
 Just keeping any useful tips/tricks/hard-fought successful build scripts I find for working with UW's compute clusters [Klone](https://hyak.uw.edu/docs/klone/architecture) and [Tillicum](https://hyak.uw.edu/docs/tillicum/architecture)

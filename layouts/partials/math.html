@@ -1,0 +1,65 @@
+{{- /*
+  Render TeX to HTML at build time with KaTeX (transform.ToMath).
+  Used by the katex shortcode and the passthrough render hook (\\( \\), $ $, \\[ \\], $$ $$).
+
+  Context: dict "tex" (string) "display" (bool) "page" (Page, for error messages)
+
+  \label and \eqref need KaTeX's `trust` option, which transform.ToMath doesn't
+  support, so they are handled here:
+    \label{X}           removed from the TeX; the output gets id="X"
+    \eqref{X} (alone)   rendered as a link to #X, showing (X)
+    \eqref{X} (inside)  rendered as plain (X)
+*/ -}}
+{{- $tex := .tex -}}
+{{- $display := .display -}}
+
+{{- $id := "" -}}
+{{- with findRESubmatch `\\label\{([^}]*)\}` $tex 1 -}}
+  {{- $id = index (index . 0) 1 -}}
+{{- end -}}
+{{- $tex = replaceRE `\\label\{[^}]*\}` "" $tex -}}
+
+{{- $href := "" -}}
+{{- with findRESubmatch `^\s*\\eqref\{([^}]*)\}\s*$` $tex 1 -}}
+  {{- $label := index (index . 0) 1 -}}
+  {{- $href = printf "#%s" $label -}}
+  {{- $tex = printf `(\text{%s})` $label -}}
+{{- end -}}
+{{- $tex = replaceRE `\\eqref\{([^}]*)\}` `(\text{$1})` $tex -}}
+
+{{- $opts := dict
+  "displayMode" $display
+  "output" "htmlAndMathml"
+  "macros" hugo.Data.katex.macros
+  "throwOnError" false
+  "strict" "ignore"
+-}}
+{{- $html := "" -}}
+{{- /* Empty math, e.g. {{< katex display >}}{{< /katex >}}, renders nothing */ -}}
+{{- if trim $tex " \n\t" -}}
+  {{- with try (transform.ToMath $tex $opts) -}}
+    {{- with .Err -}}
+      {{- warnf "math: %s: %s" $.page.File.Path . -}}
+      {{- $html = printf `<code class="math-error">%s</code>` (htmlEscape $tex) -}}
+    {{- else -}}
+      {{- /* Encode the characters markdown treats as syntax. Shortcodes such as hint
+           run their contents through markdown again, which would otherwise turn
+           e.g. the two ~ of a rendered \tilde into strikethrough and hide the accent. */ -}}
+      {{- $out := .Value -}}
+      {{- range slice (slice `\` "&#92;") (slice "~" "&#126;") (slice "_" "&#95;") (slice "*" "&#42;") (slice "$" "&#36;") (slice "`" "&#96;") (slice "[" "&#91;") (slice "]" "&#93;") -}}
+        {{- $out = replace $out (index . 0) (index . 1) -}}
+      {{- end -}}
+      {{- /* The markers let layouts/partials/math-plain.html reduce each expression
+           back to its TeX source; --minify strips them from the published pages. */ -}}
+      {{- $html = printf "<!--math-->%s<!--/math-->" $out -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $href -}}
+  {{- $html = printf `<a class="eqref" href="%s">%s</a>` . $html -}}
+{{- end -}}
+{{- with $id -}}
+  {{- $html = printf `<span id="%s">%s</span>` . $html -}}
+{{- end -}}
+{{- return $html -}}

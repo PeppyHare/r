@@ -3,10 +3,6 @@ title: Integrals of Multivalued Functions
 weight: 70
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 Now we're getting to the good stuff that would usually be skipped in undergraduate courses!
 
 Consider the example

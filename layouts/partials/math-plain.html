@@ -1,0 +1,16 @@
+{{- /* Plain text of rendered HTML, with each build-time math expression reduced to its
+     TeX source (see the <!--math--> markers in layouts/partials/math.html). Without
+     this, plainify gives the MathML text + TeX + KaTeX glyph text of every expression.
+     Used for the search index and the page description. Splits on the markers
+     rather than running one big regex, which took seconds over the whole site. */ -}}
+{{- $parts := split (string .) "<!--math-->" -}}
+{{- $out := slice (index $parts 0) -}}
+{{- range after 1 $parts -}}
+  {{- $pair := split . "<!--/math-->" -}}
+  {{- $tex := "" -}}
+  {{- with findRESubmatch `(?s)<annotation encoding="application/x-tex">(.*?)</annotation>` (index $pair 0) 1 -}}
+    {{- $tex = index (index . 0) 1 -}}
+  {{- end -}}
+  {{- $out = $out | append (printf " %s " $tex) (delimit (after 1 $pair) "") -}}
+{{- end -}}
+{{- return (delimit $out "" | plainify | htmlUnescape) -}}

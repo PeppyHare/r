@@ -48,7 +48,7 @@ Below we use homogeneous Dirichlet conditions and a smooth Gaussian bump {{< kat
 
 <p align="center"> <img alt="img/amath581/fd_toy_bvp.svg" src="/r/img/amath581/fd_toy_bvp.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/fd_toy_bvp_convergence.svg" src="/r/img/amath581/fd_toy_bvp_convergence.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Left: FDM solutions of \( u'' = f \) for several \( N \). Right: the maximum error decays quadratically in the number of grid points.</em></p>
+<p align="center"><em>Left: FDM solutions of {{< katex >}} u'' = f {{< /katex >}} for several {{< katex >}} N {{< /katex >}}. Right: the maximum error decays quadratically in the number of grid points.</em></p>
 
 We see {{< katex >}} e_N = \mathcal{O}(N^{-2}) = \mathcal{O}(\Delta t^2) {{< /katex >}}. That's not surprising, since the centered difference for \\( u'' \\) is second-order accurate:
 
@@ -89,7 +89,7 @@ Then solve \\( D \vec{u} = \vec{f} \\) with \\( D = -A + 2B \\).
 
 <p align="center"> <img alt="img/amath581/fd_advection_bvp.svg" src="/r/img/amath581/fd_advection_bvp.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/fd_advection_bvp_convergence.svg" src="/r/img/amath581/fd_advection_bvp_convergence.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>The same experiment for \( -u'' + 2u' = f \). The rate of convergence is now 1 rather than 2.</em></p>
+<p align="center"><em>The same experiment for {{< katex >}} -u'' + 2u' = f {{< /katex >}}. The rate of convergence is now 1 rather than 2.</em></p>
 
 This time convergence is slower: only {{< katex >}} \mathcal{O}(N^{-1}) = \mathcal{O}(\Delta t) {{< /katex >}}, so the method is first-order convergent. As we'll see, this is because the first-order approximation of \\( u' \\) limits the convergence rate of the whole algorithm, even though \\( u'' \\) is approximated to second order.
 

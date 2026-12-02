@@ -4,10 +4,6 @@ weight: 40
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Langmuir Probes
 
 Langmuir probes are the oldest and simplest plasma diagnostic: You simply insert an electrode into the plasma and measure the \\( I \\)-\\( V \\) curve. Doing so is fairly simple, but the probe measurements are often difficult to interpret, since extracting accurate plasma properties from measurements can be challenging.

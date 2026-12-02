@@ -23,7 +23,7 @@ That is, the Poisson equation on the unit box with Neumann boundary conditions o
 
 <p align="center"> <img alt="img/amath581/poisson_domain.svg" src="/r/img/amath581/poisson_domain.svg" width="45%" style="min-width: 0" /> <img alt="img/amath581/poisson_grid_stencils.svg" src="/r/img/amath581/poisson_grid_stencils.svg" width="45%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Left: the domain. The PDE is imposed in the interior \( (0, 1)^2 \) (shaded), Dirichlet conditions on the bottom and top faces, and Neumann conditions on the left and right faces. Right: a uniform grid with 5 points in \( x \) and 6 in \( y \), showing interior nodes, Dirichlet nodes along the top and bottom (including the corners), Neumann nodes along the left and right, and ghost points (open circles) outside the Neumann faces. The highlighted stencils are the 5-point stencil for \( \nabla^2 u \) at an interior node \( (m, n) \), the 3-point centered difference for \( \partial_x u \) at a Neumann node (which uses a ghost point), and the single point where a Dirichlet value is imposed.</em></p>
+<p align="center"><em>Left: the domain. The PDE is imposed in the interior {{< katex >}} (0, 1)^2 {{< /katex >}} (shaded), Dirichlet conditions on the bottom and top faces, and Neumann conditions on the left and right faces. Right: a uniform grid with 5 points in {{< katex >}} x {{< /katex >}} and 6 in {{< katex >}} y {{< /katex >}}, showing interior nodes, Dirichlet nodes along the top and bottom (including the corners), Neumann nodes along the left and right, and ghost points (open circles) outside the Neumann faces. The highlighted stencils are the 5-point stencil for {{< katex >}} \nabla^2 u {{< /katex >}} at an interior node {{< katex >}} (m, n) {{< /katex >}}, the 3-point centered difference for {{< katex >}} \partial_x u {{< /katex >}} at a Neumann node (which uses a ghost point), and the single point where a Dirichlet value is imposed.</em></p>
 
 ## Step 1: Choosing a Grid
 
@@ -209,7 +209,7 @@ f = -\nabla^2 u = 2\pi^2 \sin(\pi y)\cos(\pi x) + \tfrac{13}{2}\pi^2 \sin(2\pi y
 
 <p align="center"> <img alt="img/amath581/poisson_naive_solutions.webp" src="/r/img/amath581/poisson_naive_solutions.webp" width="100%" /> </p>
 
-<p align="center"><em>Solutions of the naive formulation for \( N = M = 8, 16, 32 \), compared with the exact solution (right). They don't approach the exact solution as the grid is refined.</em></p>
+<p align="center"><em>Solutions of the naive formulation for {{< katex >}} N = M = 8, 16, 32 {{< /katex >}}, compared with the exact solution (right). They don't approach the exact solution as the grid is refined.</em></p>
 
 To see where things go wrong, look at the Neumann condition along the left boundary. By the equation above, the naive method actually imposes
 
@@ -221,7 +221,7 @@ i.e. the discrete {{< katex >}} \partial_x u(y, 0) {{< /katex >}} equals the \\(
 
 <p align="center"> <img alt="img/amath581/poisson_naive_neumann.svg" src="/r/img/amath581/poisson_naive_neumann.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/poisson_naive_convergence.svg" src="/r/img/amath581/poisson_naive_convergence.svg" width="45%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Left: the centered difference approximation of \( \partial_x u(y, 0) \) from the naive solution (lines) coincides with \( -(D_y U)_{m,-1} \) (markers), and is far from zero. Right: the maximum error doesn't decrease under refinement, let alone at the expected rate \( \mathcal{O}(\Delta x^2) \).</em></p>
+<p align="center"><em>Left: the centered difference approximation of {{< katex >}} \partial_x u(y, 0) {{< /katex >}} from the naive solution (lines) coincides with {{< katex >}} -(D_y U)_{m,-1} {{< /katex >}} (markers), and is far from zero. Right: the maximum error doesn't decrease under refinement, let alone at the expected rate {{< katex >}} \mathcal{O}(\Delta x^2) {{< /katex >}}.</em></p>
 
 | \\( N = M \\) | 4 | 8 | 16 | 32 | 64 | 128 |
 |---|---|---|---|---|---|---|

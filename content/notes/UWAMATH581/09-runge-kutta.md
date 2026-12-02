@@ -30,7 +30,7 @@ The choice of points and weights {{< katex >}} (x_i, w_i) {{< /katex >}} is the 
 
 <p align="center"> <img alt="img/amath581/quadrature_rules.svg" src="/r/img/amath581/quadrature_rules.svg" width="600" /> </p>
 
-<p align="center"><em>The four quadrature rules applied to a smooth \( g \). The shaded area is what the rule computes; the exact integral is the area under \( g(x) \). Dots mark where \( g \) is evaluated.</em></p>
+<p align="center"><em>The four quadrature rules applied to a smooth {{< katex >}} g {{< /katex >}}. The shaded area is what the rule computes; the exact integral is the area under {{< katex >}} g(x) {{< /katex >}}. Dots mark where {{< katex >}} g {{< /katex >}} is evaluated.</em></p>
 
 ## From Quadrature to ODE Solvers
 

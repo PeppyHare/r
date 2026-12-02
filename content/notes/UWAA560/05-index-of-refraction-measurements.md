@@ -4,10 +4,6 @@ weight: 50
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Index of Refraction Measurements
 
 The refractive index is defined as the speed of light (in vacuum) over the phase velocity \\( n = \frac{c}{v_{\phi}} \\), \\( v_\phi = \omega / k \\). Recall that in vacuum the phase velocity is just the speed of light (\\( n = 1 \\) in vacuum). In a plasma, we know that the dispersion relation will be substantially different.

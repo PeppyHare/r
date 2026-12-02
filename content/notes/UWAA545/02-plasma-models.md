@@ -6,10 +6,6 @@ bookToc: false
 
 # Plasma Models
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 First, let's get a working definition of "plasma": "a quasi-neutral gas of charged and neutral particles that exhibit collective behavior." Many of the approaches we will describe will also apply to non-neutral plasmas. Plasmas are composed of particles (electrons, ions, neutrals) which interact through electric and magnetic fields and through collisions. Therefore, the plasma _can_ be modeled as individual particles.
 
 Plasmas exhibit collective behavior due to the long-range forces from EM field interactions. As a consequence of this collective behavior, the plasma can alternately be modeled as an electrically conducting fluid. These seemingly conflicting models can be married together by taking a statistical approach to convert from particles to a continuous distribution, or by defining fluid elements to treat as particles.

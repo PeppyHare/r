@@ -59,7 +59,7 @@ Because of the \\( -100 \\), the solution initially decays very rapidly toward \
 
 <p align="center"> <img alt="img/amath581/stiff_backward_euler.svg" src="/r/img/amath581/stiff_backward_euler.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/stiff_forward_euler.svg" src="/r/img/amath581/stiff_forward_euler.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>The stiff ODE solved with backward Euler (left) and forward Euler (right), against \( \sin(t) \), the dominant mode after the initial transient.</em></p>
+<p align="center"><em>The stiff ODE solved with backward Euler (left) and forward Euler (right), against {{< katex >}} \sin(t) {{< /katex >}}, the dominant mode after the initial transient.</em></p>
 
 Backward Euler stays stable, as expected, even for large \\( \Delta t \\). Forward Euler goes unstable roughly when \\( \Delta t > 2/100 = 0.02 \\), the limit set by \\( \lambda = -100 \\) (the Jacobian \\( \partial f / \partial u \\)).
 

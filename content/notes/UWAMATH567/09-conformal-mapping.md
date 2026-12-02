@@ -3,10 +3,6 @@ title: Conformal Mappings
 weight: 90
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Conformal Mappings
 
 There are many physical problems that require us to solve the Laplace equation on a domain \\( D \\) with some set of boundary conditions. As we've seen so far, there are certain sets of boundary conditions for which Laplace's equation is relatively easy to solve: for instance a Dirichlet boundary condition on a circle, or in the upper half-plane. But most of the time we are given more complicated geometries for the domain and boundary that require trickier approaches. One way of solving these problems is to perform a specific type of change of variables to map the original complicated domain to a simpler one that we already know how to solve.
@@ -18,8 +14,6 @@ A mapping which preserves the magnitude and sense of the angle between two smoot
 <p align="center"> <img alt="conformal-mapping-diagram.png" src="/r/img/aa567/conformal-mapping-diagram.png" /> </p>
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Theorem**
 > 
 > At each point where \\( w(z) \\) is analytic and \\( w'(z) \neq 0 \\), the mapping \\( w = w(z) \\) is conformal.

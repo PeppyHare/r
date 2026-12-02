@@ -5,9 +5,6 @@ weight: 2500
 
 ## Chapter 5 Solved Problems
 
-{{< katex display >}}
-{{< /katex >}}
-
 ### Problem 5.5
 
 {{< tabs "5.5" >}}
@@ -293,6 +290,7 @@ m = \int _0 ^R \pi r^2 \sigma \omega r \dd r = \pi \sigma \omega R^4 / 4
 (b)
 To get the magnetic dipole moment of our sphere, we need to integrate over the surface of the sphere:
 <p align="center"> <img alt="Figure 5.37a" src="/r/img/griffiths/5.37a.png" /> </p>
+
 The total charge on the shaded ring is \\( \dd q = \sigma (2 \pi R \sin \theta) R \dd \theta \\). The time to make one revolution is \\( \dd t = 2 \pi \omega \\), so the current in the ring is
 
 {{< katex display >}}

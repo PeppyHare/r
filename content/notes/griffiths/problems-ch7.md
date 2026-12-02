@@ -5,9 +5,6 @@ weight: 2700
 
 ## Chapter 7 Solved Problems
 
-{{< katex display >}}
-{{< /katex >}}
-
 
 ### Problem 7.7
 

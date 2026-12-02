@@ -7,14 +7,18 @@
 <link rel="preload" href=/r/fonts/roboto-v27-latin-regular.woff2 as="font" type="font/woff2" crossorigin="anonymous">
 <link rel="preload" href=/r/fonts/roboto-v27-latin-700.woff2 as="font" type="font/woff2" crossorigin="anonymous">
 
-{{- /* Math and pseudocode scripts. These are decided per page from its content
-     (not with a Scratch/Store "include once" flag, which survives `hugo server`
-     rebuilds and drops the scripts from re-rendered pages). */ -}}
+{{- /* Math and pseudocode assets, decided per page from its content (not with a
+     Scratch/Store "include once" flag, which survives `hugo server` rebuilds).
+     Math is rendered to HTML at build time (layouts/partials/math.html), so pages
+     only need the KaTeX stylesheet and fonts. pseudocode.js renders its own math
+     in the browser, so pseudocode pages also load the KaTeX library. */ -}}
 {{- $pseudocode := findRE "(?m)^```pseudocode" .RawContent 1 -}}
-{{- if or (.HasShortcode "katex") $pseudocode }}
-{{ partial "katex-head.html" . }}
+{{- $math := or (.HasShortcode "katex") (findRE `\\\(|\\\[|\$` .RawContent 1) -}}
+{{- if or $math $pseudocode }}
+<link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}" />
 {{- end }}
 {{- if $pseudocode }}
+<script defer src="{{ "katex/katex.min.js" | relURL }}"></script>
 <script defer src="{{ "pseudocode/pseudocode.min.js" | relURL }}"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {

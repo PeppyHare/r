@@ -1,0 +1,18 @@
+{{- /* Copy of themes/hugo-book/assets/search-data.json. The only change: math rendered
+     at build time is indexed as its TeX source (as it was when KaTeX ran in the browser),
+     not as the MathML text + TeX + KaTeX glyph text that .Plain would give. */ -}}
+[
+{{- $pages := where .Site.Pages "Kind" "in" (slice "page" "section") -}}
+{{- $pages = where $pages "Params.bookSearchExclude" "!=" true -}}
+{{- $pages = where $pages "Content" "!=" "" -}}
+
+{{- range $index, $page := $pages -}}
+{{- if gt $index 0}},{{end}} {
+  "id": {{ $index | jsonify }},
+  "href": {{ $page.RelPermalink | jsonify }},
+  "title": {{ (partial "docs/title" $page) | jsonify }},
+  "section": {{ (partial "docs/title" $page.Parent) | default $.Site.Title | jsonify }},
+  "content": {{ partial "math-plain.html" $page.Content | jsonify }}
+}
+{{- end -}}
+]

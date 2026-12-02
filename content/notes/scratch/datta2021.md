@@ -3,10 +3,6 @@ title: "Datta (2021)"
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # A Domain-Hybridized Plasma Model Using Discontinuous Galerkin Finite Elements
 
 ## Models

@@ -121,11 +121,11 @@ Now we can do a convergence study to make sure the method actually converges. On
 
 <p align="center"> <img alt="img/amath581/poisson_sylvester_solutions.webp" src="/r/img/amath581/poisson_sylvester_solutions.webp" width="100%" /> </p>
 
-<p align="center"><em>Solutions with the boundary unknowns eliminated, for \( N = M = 8, 16, 32 \), compared with the exact solution (right). Now they converge.</em></p>
+<p align="center"><em>Solutions with the boundary unknowns eliminated, for {{< katex >}} N = M = 8, 16, 32 {{< /katex >}}, compared with the exact solution (right). Now they converge.</em></p>
 
 <p align="center"> <img alt="img/amath581/poisson_sylvester_convergence.svg" src="/r/img/amath581/poisson_sylvester_convergence.svg" width="450" /> </p>
 
-<p align="center"><em>The maximum error decays like \( \mathcal{O}(\Delta x^2) \).</em></p>
+<p align="center"><em>The maximum error decays like {{< katex >}} \mathcal{O}(\Delta x^2) {{< /katex >}}.</em></p>
 
 | \\( N = M \\) | 4 | 8 | 16 | 32 | 64 | 128 |
 |---|---|---|---|---|---|---|
@@ -136,7 +136,7 @@ Every finite difference formula is second-order accurate, so we expect {{< katex
 
 <p align="center"> <img alt="img/amath581/poisson_sylvester_errors.webp" src="/r/img/amath581/poisson_sylvester_errors.webp" width="100%" /> </p>
 
-<p align="center"><em>The pointwise error for \( N = M = 8, 16, 32 \). It shrinks by about a factor of 4 each time the grid is refined.</em></p>
+<p align="center"><em>The pointwise error for {{< katex >}} N = M = 8, 16, 32 {{< /katex >}}. It shrinks by about a factor of 4 each time the grid is refined.</em></p>
 
 ## Turning the Sylvester Form into a Single System
 

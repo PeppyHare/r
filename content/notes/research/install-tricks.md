@@ -3,9 +3,6 @@ title: "Installation tricks"
 bookToc: true
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 
 # AdaptiveCPP
 

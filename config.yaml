@@ -8,13 +8,24 @@ theme: hugo-book
 disablePathToLower: true
 enableGitInfo: true
 
-# Needed for mermaid/katex shortcodes
 markup:
   highlight:
     style: fruity
   goldmark:
     renderer:
       unsafe: true
+    extensions:
+      # Math between these delimiters is passed through untouched by markdown and
+      # rendered at build time by layouts/_markup/render-passthrough.html.
+      passthrough:
+        enable: true
+        delimiters:
+          inline:
+            - ['\\(', '\\)']
+            - ['$', '$']
+          block:
+            - ['\\[', '\\]']
+            - ['$$', '$$']
   tableOfContents:
     startLevel: 1
 

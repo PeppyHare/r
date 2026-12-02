@@ -1,5 +1,4 @@
-<span {{- with .Get "class" }} class="{{ . }}" {{ end }}>
-  {{ cond (in .Params "display") "\\[" "\\(" -}}
-  {{- trim .Inner "\n" -}}
-  {{- cond (in .Params "display") "\\]" "\\)" }}
-</span>
+{{- /* Math rendered at build time, see layouts/partials/math.html.
+     Usage: {{< katex >}} inline {{< /katex >}}, {{< katex display >}} block {{< /katex >}} */ -}}
+{{- $math := partial "math.html" (dict "tex" (trim .Inner "\n") "display" (in .Params "display") "page" .Page) -}}
+<span {{- with .Get "class" }} class="{{ . }}"{{ end }}>{{ $math | safeHTML }}</span>

@@ -3,10 +3,6 @@ title: Complex Numbers
 weight: 20
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 We enter the topic of complex analysis through the usual lens: trying to take rational powers of real numbers. Within the domain of real numbers, \\( (-1)^{1/2} \\) is not defined. It turns out that if we deal with this example, we create a number system that is closed under rational powers. We define
 
 {{< katex display >}}
@@ -85,8 +81,6 @@ Quaternions do not have commutative multiplication.
 The **triangle inequality** will come up very often.
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Theorem 1.1**
 > 
 > For any \\( z_1, z_2 \in \Complex \\) we have
@@ -242,8 +236,6 @@ f'(z_0) = \lim_{z \rightarrow z_0} \frac{f(z) - f(z_0)}{z - z_0}
 The funciton \\( f(z) \\) is differentiable in a region if its derivative at every point in the region is defined.
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Theorem**
 > 
 > If \\( f(z) \\) is differentiable at \\( z_0 \\) then \\( f(z) \\) is continuous at \\( z_0 \\)

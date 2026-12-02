@@ -3,10 +3,6 @@ title: "WARPXM 201 - Unstructured Geometry"
 bookToc: true
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 Let's try to make sense of the unstructured geometry library that WARPX uses to work with unstructured meshes
 
 # Mesh Loading

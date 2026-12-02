@@ -4,8 +4,6 @@ weight: 999
 bookToc: false
 ---
 
-{{< katex >}} {{< /katex >}}
-
 # Formulary
 
 ## Kinetic Description

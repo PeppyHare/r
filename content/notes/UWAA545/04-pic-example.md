@@ -4,10 +4,6 @@ weight: 40
 # bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 Notes and details for an electrostatic PIC implementation.
 
 # Dimensions and Normalizations

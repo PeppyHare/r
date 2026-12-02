@@ -3,10 +3,6 @@ title: Syllabus
 weight: 10
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 ## Syllabus
 
 The goals of this course are:

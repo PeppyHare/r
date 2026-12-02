@@ -3,10 +3,6 @@ title: Sequences, series, and singularities
 weight: 40
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 
 # Series
 
@@ -63,8 +59,6 @@ This converges, but \\( \sum_{n=1} ^{\infty} \frac{1}{n} \\) does not.
 A complex series \\( \sum_{n=0} ^{\infty} c_n \\) is convergent if \\( \sum_{n=0} ^{\infty} |c_n| \\) is convergent. We can compare the absolute convergence with \\( \sum_{n=0} ^{\infty} r^n \\). \\( \sum_{n=0}^{\infty} |c_n| \\) is convergent if \\( \left| \frac{c_{n+1}}{c_n} \right| < 1 \\) by the same principle.
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Comparison test**
 > 
 > Suppose the series \\( \sum_{n=0} ^\infty a_n (z - z_0)^n \\) is convergent for \\( |z - z_0| < R \\). Then if for \\( n \geq N \\) we can show that
@@ -79,8 +73,6 @@ A complex series \\( \sum_{n=0} ^{\infty} c_n \\) is convergent if \\( \sum_{n=0
 ## Cauchy-Taylor theorem
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Cauchy-Taylor theorem**
 > 
 > If \\( f(z) \\) is analytic throughout the circular disk \\( |z - z_0| < R \\) , then it can be expanded in a Taylor series about the point \\( z_0 \\), and that series is convergent everywhere inside the disk.

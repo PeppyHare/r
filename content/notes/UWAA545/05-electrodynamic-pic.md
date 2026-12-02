@@ -4,10 +4,6 @@ weight: 50
 # bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 
 # Multidimensional Electrodynamic PIC
 

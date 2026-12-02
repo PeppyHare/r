@@ -3,9 +3,6 @@ title: "Collision Operators"
 bookToc: false
 ---
 
-{{< katex display >}}
-{{< /katex >}}
-
 Non-linear Fokker-Plank-Landau
 
 {{< katex display >}}

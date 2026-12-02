@@ -1,0 +1,25 @@
+# KaTeX macros used when math is rendered at build time (layouts/partials/math.html).
+#
+# \label{X} and \eqref{X} are not macros here: Hugo's transform.ToMath doesn't
+# support KaTeX's `trust` option, so \htmlId and \href are unavailable. The
+# math partial handles them itself: \label{X} gives the equation the HTML id X,
+# and a standalone \eqref{X} becomes a link to #X.
+macros:
+  '\lcm': '\mathop{\mathrm{lcm}}'
+  '\sen': '\text{sen}\,'
+  '\abs': '\lvert #1 \rvert'
+  '\dd': '\text{d}'
+  '\cross': '\times'
+  '\pdv': '\frac{\partial #1}{\partial #2}'
+  '\curl': '\nabla \cross #1'
+  '\vu': '\mathbf{\hat{#1}}'
+  '\vdot': '\dot'
+  '\div': '\nabla \cdot #1'
+  '\grad': '\nabla'
+  '\dv': '\frac{d\,#1}{d\,#2}'
+  '\gr': '\gamma'
+  '\vec': '\mathbf{#1}'
+  '\tagl': '\tag{#1}'
+  '\laplacian': '\mathbf{\nabla ^2}'
+  '\negadelta': '\nabla'
+  '\ref': '\text{#1}'

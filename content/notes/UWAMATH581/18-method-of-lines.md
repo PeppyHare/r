@@ -145,7 +145,7 @@ Take \\( f = 0 \\), \\( M = 50 \\) (so {{< katex >}} \Delta x^2 / 2 = 2 \times 1
 
 <p align="center"> <img alt="img/amath581/heat_fe_vs_be.webp" src="/r/img/amath581/heat_fe_vs_be.webp" width="100%" /> </p>
 
-<p align="center"><em>The heat equation with \( f = 0 \), solved with backward Euler (left) and with forward Euler with a time step slightly below (middle) and slightly above (right) the stability threshold \( \Delta t \leq \Delta x^2 / 2 \).</em></p>
+<p align="center"><em>The heat equation with {{< katex >}} f = 0 {{< /katex >}}, solved with backward Euler (left) and with forward Euler with a time step slightly below (middle) and slightly above (right) the stability threshold {{< katex >}} \Delta t \leq \Delta x^2 / 2 {{< /katex >}}.</em></p>
 
 - Backward Euler with {{< katex >}} \Delta t / \Delta x^2 = 2.5 {{< /katex >}} and forward Euler with {{< katex >}} \Delta t / \Delta x^2 \approx 0.48 {{< /katex >}} give essentially the same solution, even though backward Euler takes about five times fewer steps.
 - Increasing the forward Euler step only slightly, to {{< katex >}} \Delta t / \Delta x^2 \approx 0.507 {{< /katex >}} (just past the exact threshold of about \\( 0.5005 \\) for \\( M = 50 \\)), pushes {{< katex >}} 1 + \Delta t \lambda_{M-1} {{< /katex >}} below \\( -1 \\). The highest-frequency mode {{< katex >}} \vec{q}_{M-1} {{< /katex >}} (a zigzag on the grid) flips sign and grows at every step, and eventually swamps the solution.
@@ -155,4 +155,4 @@ Finally, we solve with a nontrivial, time-independent source term \\( f(x) \\) (
 
 <p align="center"> <img alt="img/amath581/heat_forced.webp" src="/r/img/amath581/heat_forced.webp" width="100%" /> </p>
 
-<p align="center"><em>The heat equation with a source term \( f(x) \) that is a mixture of three Gaussians (left). The backward Euler solution (right) converges to the steady state \( u_\infty \) (middle) as \( t \) grows.</em></p>
+<p align="center"><em>The heat equation with a source term {{< katex >}} f(x) {{< /katex >}} that is a mixture of three Gaussians (left). The backward Euler solution (right) converges to the steady state {{< katex >}} u_\infty {{< /katex >}} (middle) as {{< katex >}} t {{< /katex >}} grows.</em></p>

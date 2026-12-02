@@ -4,10 +4,6 @@ weight: 60
 bookToc: false
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Spectroscopic Measurements
 
 ## Plasma Self-Emission

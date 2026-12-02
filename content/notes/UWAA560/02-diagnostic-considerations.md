@@ -6,10 +6,6 @@ bookToc: false
 
 # General Diagnostic Considerations
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 First, let us categorize some broad categories of items to consider when we think about plasma diagnostics by asking a few questions:
 
 **Which plasma properties do we want to measure?**

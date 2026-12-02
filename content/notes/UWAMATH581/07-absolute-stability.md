@@ -45,7 +45,7 @@ So there's a limit on the size of \\( \Delta t \\) if we want the numerical solu
 
 <p align="center"> <img alt="img/amath581/forward_euler_stability_region.svg" src="/r/img/amath581/forward_euler_stability_region.svg" width="49%" style="min-width: 0" /> <img alt="img/amath581/backward_euler_stability_region.svg" src="/r/img/amath581/backward_euler_stability_region.svg" width="49%" style="min-width: 0" /> </p>
 
-<p align="center"><em>Regions of absolute stability (shaded) in the \( z = \lambda \Delta t \) plane. Left: forward Euler. Right: backward Euler.</em></p>
+<p align="center"><em>Regions of absolute stability (shaded) in the {{< katex >}} z = \lambda \Delta t {{< /katex >}} plane. Left: forward Euler. Right: backward Euler.</em></p>
 
 ### Why the Test ODE?
 

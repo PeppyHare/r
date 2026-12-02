@@ -3,10 +3,6 @@ title: Analytic Functions and Integration
 weight: 30
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 ## Analytic Functions
 
 We have seen that \\( f(z) \\) is differentiable at \\( z \\) if the limit
@@ -310,8 +306,6 @@ This neat trick will give us the residue theorem.
 In this course, we tend to skip proofs of some formulas that are not that useful in practice, but are mostly useful for proving theorems. This one is a bit of both:
 
 > [!IMPORTANT]
-> {{< katex display >}}
-{{< /katex >}}
 > **Theorem**
 > 
 > Let \\( f(z) \\) be analytic. Then \\( f(z)/(z - \xi) \\) is analytic except at \\( z = \xi \\)

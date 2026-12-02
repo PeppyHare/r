@@ -4,10 +4,6 @@ weight: 20
 bookToc: true
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Views and Spaces
 
 Let's say we have a simple problem: we want to run a vector add and we want to run it on the GPU. We may start with a code that looks like this:

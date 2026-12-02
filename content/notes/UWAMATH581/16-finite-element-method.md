@@ -37,7 +37,7 @@ If we choose \\( v \\) so that \\( v(0) = v(1) = 0 \\), the boundary terms vanis
 
 <p align="center"> <img alt="img/amath581/weak_form_cartoon.svg" src="/r/img/amath581/weak_form_cartoon.svg" width="600" /> </p>
 
-<p align="center"><em>A solution \( u \) and a possible test function \( v \) (the shaded bump). Both vanish at the boundary.</em></p>
+<p align="center"><em>A solution {{< katex >}} u {{< /katex >}} and a possible test function {{< katex >}} v {{< /katex >}} (the shaded bump). Both vanish at the boundary.</em></p>
 
 > [!NOTE]
 >
@@ -99,7 +99,7 @@ with the convention that we drop {{< katex >}} A_{j,j-1} {{< /katex >}} for \\( 
 
 <p align="center"> <img alt="img/amath581/hat_overlap_stiffness.svg" src="/r/img/amath581/hat_overlap_stiffness.svg" width="600" /> </p>
 
-<p align="center"><em>The entries of row \( j \) of \( A \) and their relation to the \( \phi_n \). Only \( \phi_{j-1} \), \( \phi_j \), and \( \phi_{j+1} \) overlap with \( \phi_j \), so the compact support of the hat functions makes most entries of \( A \) zero.</em></p>
+<p align="center"><em>The entries of row {{< katex >}} j {{< /katex >}} of {{< katex >}} A {{< /katex >}} and their relation to the {{< katex >}} \phi_n {{< /katex >}}. Only {{< katex >}} \phi_{j-1} {{< /katex >}}, {{< katex >}} \phi_j {{< /katex >}}, and {{< katex >}} \phi_{j+1} {{< /katex >}} overlap with {{< katex >}} \phi_j {{< /katex >}}, so the compact support of the hat functions makes most entries of {{< katex >}} A {{< /katex >}} zero.</em></p>
 
 Since we prescribed the {{< katex >}} \phi_j {{< /katex >}}, we can compute these integrals analytically. Write {{< katex >}} \Delta t_j = t_j - t_{j-1} {{< /katex >}} for the length of the \\( j \\)-th cell. The derivative of each hat function is piecewise constant:
 

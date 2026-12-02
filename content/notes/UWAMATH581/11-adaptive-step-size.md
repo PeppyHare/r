@@ -17,7 +17,7 @@ and suppose we want to solve it with forward Euler. Because the problem is stiff
 
 <p align="center"> <img alt="img/amath581/adaptive_forward_euler.svg" src="/r/img/amath581/adaptive_forward_euler.svg" width="600" /> </p>
 
-<p align="center"><em>Forward Euler with adaptive step sizes chosen to keep the local truncation error below \( 10^{-3} \). Tick marks show the time steps \( t_n \): very dense through the initial transient, sparse afterwards.</em></p>
+<p align="center"><em>Forward Euler with adaptive step sizes chosen to keep the local truncation error below {{< katex >}} 10^{-3} {{< /katex >}}. Tick marks show the time steps {{< katex >}} t_n {{< /katex >}}: very dense through the initial transient, sparse afterwards.</em></p>
 
 The trick is to let the update rule use a different step size at each step,
 

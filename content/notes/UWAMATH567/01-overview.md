@@ -3,10 +3,6 @@ title: Overview
 weight: 10
 ---
 
-{{< katex display >}}
-
-{{< /katex >}}
-
 # Applications of Complex Analysis (AMATH 567)
 
 This course focuses on practical applications of complex analysis. In particular we focus on the use of contour integration to solve otherwise troublesome real integrals and partial differential equations. Important topics covered in this course are:
