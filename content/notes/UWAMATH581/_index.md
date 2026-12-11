@@ -40,3 +40,6 @@ Course notes from AMATH 581 at the University of Washington, Seattle. Supplement
   - [Solving the Heat Equation with the Method of Lines](18-method-of-lines.md)
   - [Solving Poisson's Equation in 2D: Part I](19-poisson-2d-part-1.md)
   - [Solving Poisson's Equation in 2D: Part II](20-poisson-2d-part-2.md)
+  - [Solving the Wave Equation in 2D](21-wave-equation-2d.md)
+  - [Kronecker Products and Vectorized Finite Difference Methods](22-kronecker-products.md)
+  - [Survey of Ansatz Methods for PDEs](23-ansatz-methods-for-pdes.md)
